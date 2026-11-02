@@ -34,7 +34,7 @@ _powerline_setup_main(){
 
     # These options could be left to the user.  However nothing is stopping them
     # from setting them after having sourced this file.
-    GIT_PS1_SHOWUPSTREAM=verbose
+    GIT_PS1_SHOWUPSTREAM='verbose push'
     GIT_PS1_SHOWCONFLICTSTATE=1
 
     # The separator's foreground is made to match the background of the section
